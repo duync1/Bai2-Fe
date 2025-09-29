@@ -1,0 +1,295 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  margin: 0 auto;
+  width: 363px;
+  height: 774px;
+  padding: 15px 22px;
+}
+
+.content {
+  background-color: #e6f3fb;
+  padding: 6px 10px 17px 10px;
+}
+
+h2 {
+  font-size: 16px;
+  color: black;
+  font-family: "Times New Roman";
+  padding: 0;
+}
+
+.main-content {
+  border-top: 4px solid #f7a418;
+}
+
+.blogroll {
+  width: 295px;
+  height: 225px;
+  font-family: Arial;
+  margin-bottom: 5px;
+}
+
+.blogroll 
+.main-content {
+  background-color: white;
+}
+
+.blogroll 
+.main-content 
+.header {
+  display: flex;
+  gap: 7px;
+  align-items: start;
+  padding: 10px 10px 12px 10px;
+}
+
+.blogroll 
+.main-content 
+.header 
+.content-header {
+  font-size: 12px;
+  line-height: 15px;
+}
+
+.blogroll 
+.main-content 
+.header 
+.content-header 
+.title-content-header {
+  color: #0a6395;
+  font-weight: bold;
+}
+
+.blogroll 
+.main-content 
+.header 
+.content-header 
+p {
+  color: #000000;
+  font-style: italic;
+}
+
+.blogroll 
+.main-content 
+.comment-box {
+  background-color: #f9f1c2;
+  font-size: 12px;
+  line-height: 15px;
+  color: #0a6395;
+}
+
+.blogroll 
+.main-content 
+.comment-box p {
+  height: 32px;
+  padding: 8px 10px 12px 10px;
+  border-bottom: 1px solid white;
+}
+
+.blogroll 
+.main-content 
+.comment-box 
+.people-name {
+  font-weight: bold;
+}
+
+.horoscopes {
+  width: 295px;
+  height: 225px;
+  font-family: Arial;
+  margin-bottom: 22px;
+}
+
+.horoscopes 
+.main-content {
+  background-color: white;
+}
+
+.horoscopes 
+.main-content 
+.header-content {
+  display: flex;
+  padding: 20px 8px 15px 14px;
+}
+
+.horoscopes 
+.main-content 
+.header-content 
+.image-wrapper {
+  width: 111px;
+}
+
+.horoscopes
+  .main-content
+  .header-content
+  .description-content
+  .description-header
+  h3 {
+  font-size: 15px;
+  line-height: 15px;
+  color: #000000;
+}
+
+.horoscopes
+  .main-content
+  .header-content
+  .description-content
+  .description-header
+  p {
+  font-size: 11px;
+  line-height: 15px;
+  color: #595959;
+}
+
+.horoscopes 
+.main-content 
+.header-content 
+.description-content {
+  width: 177px;
+}
+
+.horoscopes
+  .main-content
+  .header-content
+  .description-content
+  .description-header {
+  margin-bottom: 12px;
+}
+
+.horoscopes
+  .main-content
+  .header-content
+  .description-content
+  .description-body {
+  font-size: 11px;
+  line-height: 14px;
+  color: black;
+}
+
+.horoscopes 
+.main-content 
+.author-footer {
+  font-size: 11px;
+  line-height: 14px;
+  position: relative;
+  color: black;
+}
+
+.horoscopes 
+.main-content 
+.author-footer 
+.image-author {
+  height: 48px;
+  overflow: hidden;
+}
+
+.horoscopes 
+.main-content 
+.author-footer 
+.image-author 
+img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+.horoscopes 
+.main-content 
+.author-footer 
+.author-information {
+  position: absolute;
+  top: 13px;
+  left: 23px;
+  bottom: 12px;
+}
+
+.horoscopes 
+.main-content 
+.author-footer 
+.author-information 
+.author-name {
+  color: #0a6395;
+  font-weight: bold;
+}
+
+.getnews {
+  width: 297px;
+  height: 132px;
+  font-family: "Times New Roman";
+  font-size: 12px;
+  line-height: 15px;
+}
+
+.getnews 
+.main-content {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+}
+
+.getnews 
+.main-content 
+.mobile-content {
+  width: 125px;
+  height: 75px;
+  margin: 24px 34px 15px 24px;
+}
+
+.getnews 
+.main-content 
+.mobile-content 
+p {
+  margin-bottom: 11px;
+}
+
+.getnews 
+.main-content 
+.image-wrapper {
+  width: 115px;
+  height: 113px;
+}
+
+.getnews 
+.main-content 
+.image-wrapper 
+img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+.getnews 
+.main-content 
+.mobile-content 
+a {
+  text-decoration: none;
+  color: #0a6395;
+}
+
+.split-line {
+  border: none;
+  border-top: 2px solid #595959;
+  margin-top: 8px;
+  margin-bottom: 6px;
+}
+
+.competions {
+  width: 300px;
+  height: 92px;
+  font-family: "Times New Roman";
+}
+
+.competions 
+.competions-content {
+  font-size: 12px;
+  line-height: 15px;
+  color: #4d5d73;
+  background-color: white;
+  border: 2px solid #595959;
+  padding: 10px 47px 8px 8px;
+}
